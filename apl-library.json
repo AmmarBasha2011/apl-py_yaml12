@@ -1,0 +1,20 @@
+{
+  "name": "py_yaml12",
+  "package": "py-yaml12",
+  "version": "1.0.0",
+  "title": "مكتبة py_yaml12 — مكتبة yaml12 للغة APL للغة APL",
+  "description": "مكتبة yaml12 للغة APL. كلمات عربية للغة APL تلف حزمة yaml12.",
+  "entry": "py_yaml12_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-yaml12"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_yaml12"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_yaml12"
+}
