@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة py_yaml12 للغة APL
 
 مكتبة yaml12 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yaml12`.
